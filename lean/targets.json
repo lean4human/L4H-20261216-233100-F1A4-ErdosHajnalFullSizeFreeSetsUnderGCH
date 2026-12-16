@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-233100-F1A4-ErdosHajnalFullSizeFreeSetsUnderGCH",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0925795db6a955faa9befb36e6d1030520b796d7f7e37df857ca787d8f9a2611",
+      "source": {
+        "revision": "8fdbc78e906348a88dd9036b76d4ea10e5eccb0b",
+        "path": "README.md",
+        "sha256": "c9a78254944552bf89a7c30dcbaee14b5d7ae1cceac2a6d91ba983ae6233af57",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős and Hajnal, Unsolved and solved problems in set theory, printed page 278, Problem 35, corrected to ask for a free set of full cardinality. The hypotheses are given on printed page 34, Section 9 and Problem 35 of their 1971 article. See also Komjáth, Problem 35, the 1999 booklet, item 7.88, and Erdős Problems, Problem 1173.",
+        "prior_credit": "The 1971 article labels Problem 35 as Hajnal’s. Erdős and Hajnal corrected the requested free-set size in 1974. Alex Gomez and Divij Motwani gave a counterexample in December 2026. 1971 年论文将第 35 题署为 Hajnal 提出。Erdős 与 Hajnal 于 1974 年修订了所求自由集的大小。Alex Gomez 与 Divij Motwani 于 2026 年 12 月给出了反例。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\omega_{\\omega+1}$ be the initial ordinal of cardinality $\\aleph_{\\omega+1}$. A set mapping $f$ assigns to each $\\alpha<\\omega_{\\omega+1}$ a subset $f(\\alpha)$ of $\\omega_{\\omega+1}$ with $\\alpha\\notin f(\\alpha)$.\n\nA subset $Y\\subseteq\\omega_{\\omega+1}$ is free for $f$ if $\\beta\\notin f(\\alpha)$ for every ordered pair of distinct elements $\\alpha,\\beta\\in Y$.\n\nUnder the assumptions below, must every such $f$ have a free subset $Y$ with $|Y|=\\aleph_{\\omega+1}$?",
+          "title": "The Erdős–Hajnal question on full-size free sets under the generalized continuum hypothesis",
+          "value": "The formalization specifies the free-set question at the successor of aleph omega. It records the upper bound on the mapping values, the strict bound on pairwise intersections, and the requirement that the free subset have the same cardinality as the domain."
+        },
+        "zh": {
+          "statement": "令 $\\omega_{\\omega+1}$ 为基数等于 $\\aleph_{\\omega+1}$ 的始序数。集合映射 $f$ 为每个 $\\alpha<\\omega_{\\omega+1}$ 指定一个 $\\omega_{\\omega+1}$ 的子集 $f(\\alpha)$，且 $\\alpha\\notin f(\\alpha)$。\n\n若对 $Y\\subseteq\\omega_{\\omega+1}$ 中任意有序的相异元素对 $\\alpha,\\beta\\in Y$，都有 $\\beta\\notin f(\\alpha)$，则称 $Y$ 是 $f$ 的自由集。\n\n在下列假设下，每个这样的 $f$ 都有满足 $|Y|=\\aleph_{\\omega+1}$ 的自由子集 $Y$ 吗？",
+          "title": "Erdős 与 Hajnal 关于广义连续统假设下满基数自由集的问题",
+          "value": "这一定式明确了阿列夫欧米伽的后继基数上的自由集问题。它给出映射值大小的上界和两两交集大小的严格上界，并要求自由子集与定义域等势。"
+        }
+      }
+    }
+  }
 }
